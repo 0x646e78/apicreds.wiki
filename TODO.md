@@ -1,37 +1,41 @@
+Some random ideas
+
 **Define skeleton credential types, i.e**
 - AWS
   - description
   - accessid
   - secret
   - default_region
-- Rattic
-- New Relic
+- Non-specific
   - description
   - key
 
-**Create a set of storage mechanisms, such as:**
-* AES localfile
-* git + ssh
+**Support storage backends, such as:**
+* bitwarden
 * lastpass
-* keypass (?)
 * 1password
-* RatticDB
+* OS keystore
 
-**create global config variables/options:**
-* storage mechanism + associated settings
+**Encryption via gpg or ssh key? **
+
+**create global config file **
+* default key
+* storage backend
 * optional timeout periods
-
-**Add ability to optionally change API keys**
+* lockout periods
 
 **Allow for non-interactive shells**
 
-**Make multi-platform**
+**How to work on OSX with their terminal restore stuff**
 
 **Investigate whether we are using an optimal encryption mode, keylength, etc**
 
-**Install options**
-bashrc sourced, setup.py, manual
+**Better installer**
 
 **Ensure redundancy - backup the encrypted file until re-encrypted and verified**
+
+** Cache an open time**
+
+Or at least something so that list and use don't need to have the passphrase typed twice.
 
 **If .git exists in the dir where a local keyfile is created, ensure the keyfile name is in .git_ignore**
